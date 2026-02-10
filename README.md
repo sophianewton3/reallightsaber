@@ -1,11 +1,11 @@
-# - Background: black
-# - Hilt: silver/gray with a darker grip
-# - Blade: draws white first, then animates to purple
+# - Background= black
+# - Hilt= silver/gray with a darker grip
+# - Blade= draws white first, then animates to purple
 
 import turtle
 import time
 
-# SETUP (screen + turtle)
+# SETUP 
 screen = turtle.Screen()
 screen.bgcolor("black")
 screen.title("Purple Lightsaber")
@@ -82,7 +82,7 @@ colors = [
     "#D27BFF", "#C24DFF", "#B000FF", "#8A00D4"
 ]
 
-# ITERATION again (loop through colors)
+# ITERATION for colors
 for c in colors:
     # go back to start each time so we repaint over the blade
     pen.penup()
@@ -99,7 +99,7 @@ for c in colors:
 
     time.sleep(0.08)  # small pause so you can see it change
 
-# CONDITIONAL (if statement)
+# CONDITIONAL (cool as if statement)
 if c == colors[-1]:
     pen.penup()
     pen.goto(-140, 140)
